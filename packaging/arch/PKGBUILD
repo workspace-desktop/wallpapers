@@ -1,0 +1,19 @@
+# packaging/obs/prepare.sh puts the version and the sum in, and makes the source archive.
+pkgname=workspace-wallpapers
+# pacman allows no hyphen, and sorts 1alpha before 1.
+_version=0
+pkgver=${_version/-/}
+pkgrel=1
+pkgdesc='Pictures for the desktop Workspace'
+arch=(any)
+url='https://github.com/workspace-desktop/wallpapers'
+license=(CC-BY-4.0)
+options=(!debug)
+source=("workspace-wallpapers-v$_version.tar.zst")
+sha256sums=(0000000000000000000000000000000000000000000000000000000000000000)
+
+package() {
+    cd "workspace-wallpapers-v$_version"
+    packaging/stage.sh "$pkgdir"
+    install -Dm644 -t "$pkgdir/usr/share/licenses/$pkgname" LICENSE README.md
+}

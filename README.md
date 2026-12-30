@@ -1,0 +1,46 @@
+# Wallpapers for Workspace
+
+The photos that the desktop [Workspace](https://github.com/workspace-desktop/workspace) shows
+until you pick your own. They are an extra package, `workspace-wallpapers`. Workspace runs
+without it and then shows your accent color.
+
+## The photos
+
+| Photo | File | By | Licence |
+| --- | --- | --- | --- |
+| Leaves, the default in light mode | `leaves.jpg` | cadenwolfgang | CC BY 4.0 |
+| Rain at night, the default in dark mode | `rain-at-night.jpg` | cadenwolfgang | CC BY 4.0 |
+| Billiard ball | `billiard-ball.jpg` | cadenwolfgang | CC BY 4.0 |
+| Heliconia | `heliconia.jpg` | cadenwolfgang | CC BY 4.0 |
+| Red moth | `red-moth.jpg` | cadenwolfgang | CC BY 4.0 |
+
+You find cadenwolfgang at [wuffler.neocities.org](https://wuffler.neocities.org) and
+[@cadenwolfgang@furry.engineer](https://furry.engineer/@cadenwolfgang).
+
+You may use, change and share the photos if you name the photographer. Every file has the
+name, the links and the licence inside. The full licence is in [LICENSE](LICENSE). The
+scripts and package recipes are [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+## Add a photo
+
+1. Get the photographer's permission in writing, with a licence that allows changes and
+   sharing. CC BY 4.0 and CC0 1.0 are fine.
+2. Add an entry to `photos/wallpapers.json`. `original` is the name of the file you got.
+3. Run `tools/build.py FOLDER_WITH_ORIGINALS NAME`. It scales the photo to 3840 pixels,
+   removes what the camera wrote into it, and adds the credits. It needs Pillow.
+4. Add a row to the table above.
+
+Keep the names of files that were in a release. Somebody may have picked one, and Workspace
+remembers the path.
+
+## Make your own package
+
+Workspace looks for any package that puts a folder with a `wallpapers.json` in
+`/usr/share/workspace/wallpapers`. A distribution can ship its own pictures that way and
+make them the default. The format is described in
+[docs/wallpapers.md](https://github.com/workspace-desktop/workspace/blob/develop/docs/wallpapers.md).
+
+## Releases
+
+A version is a tag, such as `v1`. `packaging/obs/prepare.sh VERSION OUT_DIR` makes the source
+package for the openSUSE Build Service from the current commit.

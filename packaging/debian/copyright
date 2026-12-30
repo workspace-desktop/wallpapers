@@ -1,0 +1,13 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Source: https://github.com/workspace-desktop/wallpapers
+
+Files: *
+Copyright: Workspace contributors
+License: CC0-1.0
+ On Debian systems, the full text is in /usr/share/common-licenses/CC0-1.0.
+
+Files: photos/*.jpg
+Copyright: 2026 cadenwolfgang, https://wuffler.neocities.org
+License: CC-BY-4.0
+ Creative Commons Attribution 4.0 International.
+ https://creativecommons.org/licenses/by/4.0/

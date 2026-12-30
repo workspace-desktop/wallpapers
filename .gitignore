@@ -1,0 +1,3 @@
+# Copies in formats that not every system opens yet.
+/avif/
+__pycache__/

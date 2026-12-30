@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "priority": 0,
+  "light": "leaves.jpg",
+  "dark": "rain-at-night.jpg",
+  "wallpapers": [
+    {
+      "file": "leaves.jpg", "title": "Leaves", "by": "cadenwolfgang", "license": "CC-BY-4.0", "color": "#243910",
+      "url": "https://wuffler.neocities.org", "links": ["https://furry.engineer/@cadenwolfgang"], "original": "IMG_1465.JPG"
+    },
+    {
+      "file": "rain-at-night.jpg", "title": "Rain at night", "by": "cadenwolfgang", "license": "CC-BY-4.0", "color": "#2a2b2a",
+      "url": "https://wuffler.neocities.org", "links": ["https://furry.engineer/@cadenwolfgang"], "original": "IMG_3216.JPG"
+    },
+    {
+      "file": "billiard-ball.jpg", "title": "Billiard ball", "by": "cadenwolfgang", "license": "CC-BY-4.0", "color": "#817f87",
+      "url": "https://wuffler.neocities.org", "links": ["https://furry.engineer/@cadenwolfgang"], "original": "IMG_3951.JPG"
+    },
+    {
+      "file": "heliconia.jpg", "title": "Heliconia", "by": "cadenwolfgang", "license": "CC-BY-4.0", "color": "#40492e",
+      "url": "https://wuffler.neocities.org", "links": ["https://furry.engineer/@cadenwolfgang"], "original": "IMG_4665.JPG"
+    },
+    {
+      "file": "red-moth.jpg", "title": "Red moth", "by": "cadenwolfgang", "license": "CC-BY-4.0", "color": "#111a2e",
+      "url": "https://wuffler.neocities.org", "links": ["https://furry.engineer/@cadenwolfgang"], "original": "IMG_5499.JPG"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Source: workspace-wallpapers
+Section: graphics
+Priority: optional
+Maintainer: Workspace <noreply@github.com>
+Homepage: https://github.com/workspace-desktop/wallpapers
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Build-Depends: debhelper-compat (= 13)
+
+Package: workspace-wallpapers
+Architecture: all
+Depends: ${misc:Depends}
+Description: Pictures for the desktop Workspace
+ The photos that Workspace shows on the desktop and offers in Settings. README.md
+ names the people who took them.
