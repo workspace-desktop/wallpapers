@@ -29,8 +29,7 @@ XMP = """<?xpacket begin="\ufeff" id="W5M0MpCehiHzreSzNTczkc9d"?>
 <dc:relation><rdf:Bag>{links}</rdf:Bag></dc:relation>
 <cc:license rdf:resource="{url}"/>
 <cc:attributionName>{name}</cc:attributionName>
-<cc:attributionURL rdf:resource="{first}"/>
-<xmpRights:Marked>{marked}</xmpRights:Marked>
+{home}<xmpRights:Marked>{marked}</xmpRights:Marked>
 <xmpRights:WebStatement>{url}</xmpRights:WebStatement>
 </rdf:Description></rdf:RDF></x:xmpmeta>
 <?xpacket end="r"?>"""
@@ -38,7 +37,7 @@ XMP = """<?xpacket begin="\ufeff" id="W5M0MpCehiHzreSzNTczkc9d"?>
 
 def build(entry, originals):
     label, url = LICENSES[entry["license"]]
-    name, links = entry["by"], [entry["url"], *entry.get("links", [])]
+    name, links = entry["by"], [link for link in (entry.get("url"), *entry.get("links", [])) if link]
     rights = f"{name}, {label}, {url}"
     image = ImageOps.exif_transpose(Image.open(originals / entry["original"]))
     if profile := image.info.get("icc_profile"):
@@ -50,9 +49,11 @@ def build(entry, originals):
     clean = Image.new("RGB", image.size)
     clean.paste(image)
     exif = Image.Exif()
-    exif[0x010E], exif[0x013B], exif[0x8298] = entry["title"], f"{name}, {' '.join(links)}", rights
+    credit = f"{name}, {' '.join(links)}" if links else name
+    exif[0x010E], exif[0x013B], exif[0x8298] = entry["title"], credit, rights
     xmp = XMP.format(
-        title=escape(entry["title"]), name=escape(name), rights=escape(rights), url=url, first=escape(links[0]),
+        title=escape(entry["title"]), name=escape(name), rights=escape(rights), url=url,
+        home=f'<cc:attributionURL rdf:resource="{escape(links[0])}"/>\n' if links else "",
         marked="False" if entry["license"] == "CC0-1.0" else "True",
         links="".join(f"<rdf:li>{escape(link)}</rdf:li>" for link in links))
     out = PHOTOS / entry["file"]

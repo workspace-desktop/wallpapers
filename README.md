@@ -23,12 +23,25 @@ scripts and package recipes are [CC0 1.0](https://creativecommons.org/publicdoma
 
 ## Add a photo
 
-1. Get the photographer's permission in writing, with a licence that allows changes and
-   sharing. CC BY 4.0 and CC0 1.0 are fine.
-2. Add an entry to `photos/wallpapers.json`. `original` is the name of the file you got.
-3. Run `tools/build.py FOLDER_WITH_ORIGINALS NAME`. It scales the photo to 3840 pixels,
-   removes what the camera wrote into it, and adds the credits. It needs Pillow.
-4. Add a row to the table above.
+Everybody can offer a photo with a pull request. The form in it asks what we need to know.
+
+1. It has to be your own photo, or the photographer has to agree in public. A comment from them
+   in the pull request is enough. So is a page of theirs that shows the photo with its licence.
+   "I found it on the internet" is not.
+2. The licence is CC BY 4.0 or CC0 1.0. Both let everybody use, change and sell the photo.
+3. Add an entry to `photos/wallpapers.json`. `original` is the name of your file. `url` is the
+   link in the credits, leave it out if you want none.
+4. Run `tools/build.py FOLDER_WITH_ORIGINALS NAME`, with the file name without `.jpg`. It
+   scales the photo to 3840 pixels, removes what the camera wrote into it, such as the place,
+   and adds the credits. It needs Pillow.
+5. Add a row to the table above. Do not add the original.
+
+Before a photo gets in, we look for it with an image search. If we are not sure who took it, we
+ask for proof, for example another photo from the same moment. If we still are not sure, it
+stays out.
+
+Is a photo of yours in here without your permission? Write to the address on
+[workspacedesktop.org/impressum](https://workspacedesktop.org/impressum) and we take it out.
 
 Keep the names of files that were in a release. Somebody may have picked one, and Workspace
 remembers the path.
