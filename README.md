@@ -23,21 +23,18 @@ scripts and package recipes are [CC0 1.0](https://creativecommons.org/publicdoma
 
 ## Add a picture
 
-Everybody can offer a picture with a pull request. The form in it asks what we need to know.
 Photos, drawings, 3D renders and shaders are all welcome, as long as the result is one still
 picture. We do not take pictures made by AI.
 
-1. It has to be your own work, or the person who made it has to agree in public. A comment from
-   them in the pull request is enough. So is a page of theirs that shows the picture with its
-   licence. "I found it on the internet" is not.
-2. The licence is CC BY 4.0 or CC0 1.0. Both let everybody use, change and sell the picture.
-3. Add an entry to `photos/wallpapers.json`. `original` is the name of your file, a JPEG or a
-   PNG that is at least 3840 pixels wide. `url` is the link in the credits, leave it out if you
-   want none.
-4. Run `tools/build.py FOLDER_WITH_ORIGINALS NAME`, with the file name without `.jpg`. It
-   scales the picture to 3840 pixels, removes what a camera wrote into it, such as the place,
-   and adds the credits. It needs Pillow.
-5. Add a row to the table above. Do not add the original.
+**[Offer your picture here](https://github.com/workspace-desktop/wallpapers/discussions/new?category=show-and-tell).**
+You need a GitHub account. Drop the picture into the form and answer a few questions. We do
+the rest and answer there.
+
+- It has to be your own work, or the person who made it has to agree in public. A comment from
+  them is enough. So is a page of theirs that shows the picture with its licence. "I found it
+  on the internet" is not.
+- The licence is CC BY 4.0 or CC0 1.0. Both let everybody use, change and sell the picture.
+- It is a JPEG or a PNG that is at least 3840 pixels wide.
 
 Before a picture gets in, we look for it with an image search. If we are not sure who made it,
 we ask for proof: another photo from the same moment, a sketch, or the project file. If we
@@ -45,6 +42,18 @@ still are not sure, it stays out.
 
 Is a picture of yours in here without your permission? Write to the address on
 [workspacedesktop.org/impressum](https://workspacedesktop.org/impressum) and we take it out.
+
+### With a pull request
+
+If you know Git, you can add the picture yourself. The form in the pull request asks the same
+questions.
+
+1. Add an entry to `photos/wallpapers.json`. `original` is the name of your file. `url` is the
+   link in the credits, leave it out if you want none.
+2. Run `tools/build.py FOLDER_WITH_ORIGINALS NAME`, with the file name without `.jpg`. It
+   scales the picture to 3840 pixels, removes what a camera wrote into it, such as the place,
+   and adds the credits. It needs Pillow.
+3. Add a row to the table above. Do not add the original.
 
 Keep the names of files that were in a release. Somebody may have picked one, and Workspace
 remembers the path.

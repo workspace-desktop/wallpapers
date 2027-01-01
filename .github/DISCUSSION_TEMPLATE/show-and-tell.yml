@@ -1,0 +1,62 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Offer a wallpaper
+
+        Thank you! Write the name of your picture as the title, fill in the form, and that is all. We do the rest and answer here.
+
+        **Everybody can see the picture as soon as you post it.** A photo from a phone or a camera can contain the place where you took it. Remove the location before you upload the photo if you want to keep that private.
+  - type: textarea
+    id: picture
+    attributes:
+      label: The picture
+      description: Drop it into this field. It should be a JPEG or PNG and at least 3840 pixels wide. If it is too large for GitHub, put a link to it here instead.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name for the credits
+      description: Who made it? This can be a nickname.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link for the credits
+      description: Your website or profile, if you want one there.
+  - type: dropdown
+    id: license
+    attributes:
+      label: Licence
+      description: With both, everybody may use, change and even sell the picture. You can't take this back later.
+      options:
+        - CC BY 4.0, people have to name who made it
+        - CC0 1.0, people don't have to name anybody
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: How can we see who made it?
+      description: Drop pictures or screenshots into this field, or paste a link.
+      placeholder: |
+        I made it: another photo from the same moment, a sketch, a screenshot of the project file, or a link to a page of mine that shows the picture.
+
+        Somebody else made it: a link to the post where they agree to this licence, and a screenshot of it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Please check
+      options:
+        - label: I made this picture, or the person who made it agrees to this licence in public.
+          required: true
+        - label: No AI made it, and it doesn't mainly show somebody else's work, such as a painting, a poster, a logo or a character from a game.
+          required: true
+        - label: If it contains 3D models, textures, shaders or other parts by somebody else, their licence allows this.
+          required: true
+        - label: Nobody can be recognized in it, and it shows no number plates, addresses or other private things.
+          required: true
