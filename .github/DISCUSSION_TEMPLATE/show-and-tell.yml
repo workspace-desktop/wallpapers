@@ -40,7 +40,11 @@ body:
     id: proof
     attributes:
       label: How can we see who made it?
-      description: For example another photo from the same moment, a sketch or a picture of the project file. A page of yours that shows the picture is fine too. If somebody else made it, put a link here to where they agree to this licence.
+      description: Drop pictures or screenshots into this field, or paste a link.
+      placeholder: |
+        I made it: another photo from the same moment, a sketch, a screenshot of the project file, or a link to a page of mine that shows the picture.
+
+        Somebody else made it: a link to the post where they agree to this licence, and a screenshot of it.
     validations:
       required: true
   - type: checkboxes
@@ -51,6 +55,8 @@ body:
         - label: I made this picture, or the person who made it agrees to this licence in public.
           required: true
         - label: No AI made it, and it doesn't mainly show somebody else's work, such as a painting, a poster, a logo or a character from a game.
+          required: true
+        - label: If it contains 3D models, textures, shaders or other parts by somebody else, their licence allows this.
           required: true
         - label: Nobody can be recognized in it, and it shows no number plates, addresses or other private things.
           required: true
