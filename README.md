@@ -67,5 +67,6 @@ make them the default. The format is described in
 
 ## Releases
 
-A version is a tag, such as `v1`. `packaging/obs/prepare.sh VERSION OUT_DIR` makes the source
+A version is a tag, such as `v1`. Silas approves it first, see [AGENTS.md](AGENTS.md#releases).
+`packaging/obs/prepare.sh VERSION OUT_DIR` makes the source
 package for the openSUSE Build Service from the current commit.
